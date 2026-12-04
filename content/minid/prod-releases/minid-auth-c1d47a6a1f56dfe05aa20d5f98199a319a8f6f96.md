@@ -1,6 +1,6 @@
 ---
 title: minid
-date: 2026-12-04T07:12:39Z
+date: 2026-12-04T07:44:23Z
 environment: prod
 ---
 - MIN-4124: Oppvarming av forespørselsstien med minid-commons 0.7.0 (#1080)
