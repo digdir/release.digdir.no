@@ -4,6 +4,9 @@
 &lt;li&gt;EUW-2203: Kaskaderevokasjon av brukarstad, teneste og instans (#238)&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>digital-lommebok</title><link>https://release.digdir.no/digital-lommebok/test-releases/digital-lommebok-rp-register-selfservice-07a8230b8a64aaaf5cef162cf4d71d88cb5b69a9/</link><pubDate>Fri, 04 Dec 2026 08:13:47 +0000</pubDate><guid>https://release.digdir.no/digital-lommebok/test-releases/digital-lommebok-rp-register-selfservice-07a8230b8a64aaaf5cef162cf4d71d88cb5b69a9/</guid><description>&lt;ul&gt;
 &lt;li&gt;EUW-2203: Kaskaderevokasjon av brukarstad, teneste og instans (#238)&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>minid</title><link>https://release.digdir.no/minid/prod-releases/minid-datawasher-4acb17cbc2d64a683dba5e98972fb404d3d0c844/</link><pubDate>Fri, 04 Dec 2026 08:13:25 +0000</pubDate><guid>https://release.digdir.no/minid/prod-releases/minid-datawasher-4acb17cbc2d64a683dba5e98972fb404d3d0c844/</guid><description>&lt;ul&gt;
+&lt;li&gt;MIN-4124: Oppvarming av forespørselsstien med minid-commons 0.7.0 (#502)&lt;/li&gt;
+&lt;li&gt;Library upgrades&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>minid</title><link>https://release.digdir.no/minid/prod-releases/minid-notification-server-ab5a297bae3cd705db0d7babdfc62e43cb9881fb/</link><pubDate>Fri, 04 Dec 2026 08:12:28 +0000</pubDate><guid>https://release.digdir.no/minid/prod-releases/minid-notification-server-ab5a297bae3cd705db0d7babdfc62e43cb9881fb/</guid><description>&lt;ul&gt;
 &lt;li&gt;MIN-4124: Oppvarming av forespørselsstien med minid-commons 0.7.0 (#1013)&lt;/li&gt;
 &lt;li&gt;Library upgrades&lt;/li&gt;
