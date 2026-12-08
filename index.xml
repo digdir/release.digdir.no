@@ -5,6 +5,8 @@
 &lt;li&gt;MOVE-5515 Gjer Tuple i OrganizationWasher om til record (UseRecords)&lt;/li&gt;
 &lt;li&gt;MOVE-5515 Bruk Stream.toList() i OrganizationService (UseStreamToList)&lt;/li&gt;
 &lt;li&gt;MOVE-5515 Moderniser Java-koden med OpenRewrite (UpgradeToJava25)&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>elma</title><link>https://release.digdir.no/elma/prod-releases/elma-batch-8fb5383c95cd1a698c193c303a24df454d141939/</link><pubDate>Tue, 08 Dec 2026 07:24:21 +0000</pubDate><guid>https://release.digdir.no/elma/prod-releases/elma-batch-8fb5383c95cd1a698c193c303a24df454d141939/</guid><description>&lt;ul&gt;
+&lt;li&gt;Library upgrades&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>eformidling</title><link>https://release.digdir.no/eformidling/prod-releases/efm-sr-proxy-3f8ee390c5ffa241c630becb4ee925ee04c1476a/</link><pubDate>Tue, 08 Dec 2026 07:16:25 +0000</pubDate><guid>https://release.digdir.no/eformidling/prod-releases/efm-sr-proxy-3f8ee390c5ffa241c630becb4ee925ee04c1476a/</guid><description>&lt;ul&gt;
 &lt;li&gt;MOVE-5534 Gjør ClientConfigurationProperties om til records (#95)&lt;/li&gt;
 &lt;li&gt;MOVE-5534 Gjør ClientConfigurationProperties om til records&lt;/li&gt;
