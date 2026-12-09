@@ -1,4 +1,15 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Release notes</title><link>https://release.digdir.no/eformidling/prod-releases/</link><description>Recent content on Release notes</description><generator>Hugo</generator><language>nb</language><lastBuildDate>Tue, 08 Dec 2026 07:32:25 +0000</lastBuildDate><atom:link href="https://release.digdir.no/eformidling/prod-releases/index.xml" rel="self" type="application/rss+xml"/><item><title>eformidling</title><link>https://release.digdir.no/eformidling/prod-releases/efm-service-registry-67cfd025a26cacd49cfb43a3a088710c34c5710d/</link><pubDate>Tue, 08 Dec 2026 07:32:25 +0000</pubDate><guid>https://release.digdir.no/eformidling/prod-releases/efm-service-registry-67cfd025a26cacd49cfb43a3a088710c34c5710d/</guid><description>&lt;ul&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Release notes</title><link>https://release.digdir.no/eformidling/prod-releases/</link><description>Recent content on Release notes</description><generator>Hugo</generator><language>nb</language><lastBuildDate>Wed, 09 Dec 2026 10:56:34 +0000</lastBuildDate><atom:link href="https://release.digdir.no/eformidling/prod-releases/index.xml" rel="self" type="application/rss+xml"/><item><title>eformidling</title><link>https://release.digdir.no/eformidling/prod-releases/efm-move-admin-5159d082ecc5934fa6facb5bc3368bcdf4b1dd33/</link><pubDate>Wed, 09 Dec 2026 10:56:34 +0000</pubDate><guid>https://release.digdir.no/eformidling/prod-releases/efm-move-admin-5159d082ecc5934fa6facb5bc3368bcdf4b1dd33/</guid><description>&lt;ul&gt;
+&lt;li&gt;MOVE-5542 Bytt ut Date, Calendar og TimeZone med java.time (#452)&lt;/li&gt;
+&lt;li&gt;MOVE-5541 Gjør Lombok DataValue-klasser om til records (#451)&lt;/li&gt;
+&lt;li&gt;MOVE-5540 Fjern overflødige egenskaper fra rot-pom (#450)&lt;/li&gt;
+&lt;li&gt;MOVE-5539 Overstyr unzipper til 0.12.4 for CVE-2026-59972 (#454)&lt;/li&gt;
+&lt;li&gt;Library upgrades&lt;/li&gt;
+&lt;li&gt;MOVE-5540 Skriv gjenværende switch-setninger om til pilform (#447)&lt;/li&gt;
+&lt;li&gt;MOVE-5540 Kjør UseRecords fra efm-openrewrite (#446)&lt;/li&gt;
+&lt;li&gt;MOVE-5540 Kjør UseStreamToList fra efm-openrewrite (#445)&lt;/li&gt;
+&lt;li&gt;MOVE-5540 Kjør UseSequencedCollection fra efm-openrewrite (#444)&lt;/li&gt;
+&lt;li&gt;MOVE-5540 Kjør UpgradeToJava25 fra efm-openrewrite (#443)&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>eformidling</title><link>https://release.digdir.no/eformidling/prod-releases/efm-service-registry-67cfd025a26cacd49cfb43a3a088710c34c5710d/</link><pubDate>Tue, 08 Dec 2026 07:32:25 +0000</pubDate><guid>https://release.digdir.no/eformidling/prod-releases/efm-service-registry-67cfd025a26cacd49cfb43a3a088710c34c5710d/</guid><description>&lt;ul&gt;
 &lt;li&gt;MOVE-5585 fix: Svar 400 når databasen avviser ein ny prosess (#590)&lt;/li&gt;
 &lt;li&gt;MOVE-5507 fix: Lagra alle eller ingen prosessar i POST processeslist (#589)&lt;/li&gt;
 &lt;li&gt;MOVE-5511 refactor: Bruk Stream.toList() i ServiceRecord (UseStreamToList) (#587)&lt;/li&gt;
