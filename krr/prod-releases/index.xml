@@ -14,6 +14,9 @@
 &lt;li&gt;KRR-1247 follow up on copilot review&lt;/li&gt;
 &lt;li&gt;KRR-1247 feedback from copilot and trivy&lt;/li&gt;
 &lt;li&gt;KRR-1247 Destruktive bulk-operasjoner skal kreve POST med CSRF og bekreftelse på serveren&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>krr</title><link>https://release.digdir.no/krr/prod-releases/krr-backend-9310f8a552a5c407e2cefa85b8209906f7f5cb03/</link><pubDate>Wed, 09 Dec 2026 08:38:46 +0000</pubDate><guid>https://release.digdir.no/krr/prod-releases/krr-backend-9310f8a552a5c407e2cefa85b8209906f7f5cb03/</guid><description>&lt;ul&gt;
+&lt;li&gt;Library upgrades&lt;/li&gt;
+&lt;li&gt;KRR-1255_utgaatt_kontaktinfo_fix (#970)&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>krr</title><link>https://release.digdir.no/krr/prod-releases/krr-admin-c413a03b07240ee462233e5e966af39b6bcf93b5/</link><pubDate>Fri, 20 Nov 2026 12:52:00 +0000</pubDate><guid>https://release.digdir.no/krr/prod-releases/krr-admin-c413a03b07240ee462233e5e966af39b6bcf93b5/</guid><description>&lt;ul&gt;
 &lt;li&gt;Library upgrades&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>krr</title><link>https://release.digdir.no/krr/prod-releases/minid-varsling-2a33cd0de7dd5109214c359997ce21edad97502a/</link><pubDate>Fri, 20 Nov 2026 12:19:02 +0000</pubDate><guid>https://release.digdir.no/krr/prod-releases/minid-varsling-2a33cd0de7dd5109214c359997ce21edad97502a/</guid><description>&lt;ul&gt;

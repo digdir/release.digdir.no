@@ -14,6 +14,9 @@
 &lt;li&gt;KRR-1247 follow up on copilot review&lt;/li&gt;
 &lt;li&gt;KRR-1247 feedback from copilot and trivy&lt;/li&gt;
 &lt;li&gt;KRR-1247 Destruktive bulk-operasjoner skal kreve POST med CSRF og bekreftelse på serveren&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>krr</title><link>https://release.digdir.no/krr/prod-releases/krr-backend-9310f8a552a5c407e2cefa85b8209906f7f5cb03/</link><pubDate>Wed, 09 Dec 2026 08:38:46 +0000</pubDate><guid>https://release.digdir.no/krr/prod-releases/krr-backend-9310f8a552a5c407e2cefa85b8209906f7f5cb03/</guid><description>&lt;ul&gt;
+&lt;li&gt;Library upgrades&lt;/li&gt;
+&lt;li&gt;KRR-1255_utgaatt_kontaktinfo_fix (#970)&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>elma</title><link>https://release.digdir.no/elma/prod-releases/elma-provider-8fb5383c95cd1a698c193c303a24df454d141939/</link><pubDate>Tue, 08 Dec 2026 07:35:21 +0000</pubDate><guid>https://release.digdir.no/elma/prod-releases/elma-provider-8fb5383c95cd1a698c193c303a24df454d141939/</guid><description>&lt;ul&gt;
 &lt;li&gt;Library upgrades&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>eformidling</title><link>https://release.digdir.no/eformidling/prod-releases/efm-service-registry-67cfd025a26cacd49cfb43a3a088710c34c5710d/</link><pubDate>Tue, 08 Dec 2026 07:32:25 +0000</pubDate><guid>https://release.digdir.no/eformidling/prod-releases/efm-service-registry-67cfd025a26cacd49cfb43a3a088710c34c5710d/</guid><description>&lt;ul&gt;
