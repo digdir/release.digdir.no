@@ -3,6 +3,8 @@
 &lt;li&gt;KRR-1277 Kjør UseRecords fra efm-openrewrite&lt;/li&gt;
 &lt;li&gt;KRR-1277 Kjør UpgradeToJava25 fra efm-openrewrite&lt;/li&gt;
 &lt;li&gt;Library upgrades&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>krr</title><link>https://release.digdir.no/krr/prod-releases/minprofil-503f85699ce01b8738b16e53dba90770dd89423d/</link><pubDate>Wed, 16 Dec 2026 11:14:05 +0000</pubDate><guid>https://release.digdir.no/krr/prod-releases/minprofil-503f85699ce01b8738b16e53dba90770dd89423d/</guid><description>&lt;ul&gt;
+&lt;li&gt;Library upgrades&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>elma</title><link>https://release.digdir.no/elma/prod-releases/elma-rest-api-f701f08f5dca5e4fcf7bb4a6bdbefe2f249b9287/</link><pubDate>Wed, 16 Dec 2026 11:10:09 +0000</pubDate><guid>https://release.digdir.no/elma/prod-releases/elma-rest-api-f701f08f5dca5e4fcf7bb4a6bdbefe2f249b9287/</guid><description>&lt;ul&gt;
 &lt;li&gt;Library upgrades&lt;/li&gt;
 &lt;li&gt;MOVE-5601 Valider sertifikat (OCSP og CRL) før databasetransaksjonen (#931)&lt;/li&gt;
