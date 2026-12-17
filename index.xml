@@ -3,6 +3,10 @@
 &lt;li&gt;MIN-4335: Admin support via the shared admin-client config (#388)&lt;/li&gt;
 &lt;li&gt;MIN-4388: Assume user authentication for BrowserStack-signed Android builds in test (#387)&lt;/li&gt;
 &lt;li&gt;Library upgrades&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>minid</title><link>https://release.digdir.no/minid/prod-releases/minid-wallet-backend-01193e2bfd3b49c939c71c5ae17182ea7166b73d/</link><pubDate>Thu, 17 Dec 2026 12:15:28 +0000</pubDate><guid>https://release.digdir.no/minid/prod-releases/minid-wallet-backend-01193e2bfd3b49c939c71c5ae17182ea7166b73d/</guid><description>&lt;ul&gt;
+&lt;li&gt;MIN-4125: Count wrong one-time codes in onboarding towards quarantine (#417)&lt;/li&gt;
+&lt;li&gt;MIN-4336: Admin support via the shared admin-client config (#416)&lt;/li&gt;
+&lt;li&gt;Library upgrades&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>eidas</title><link>https://release.digdir.no/eidas/prod-releases/eidas-freg-gateway-fe73934ff2e9a01bf694a12caafd08f0af58ffed/</link><pubDate>Thu, 17 Dec 2026 12:11:22 +0000</pubDate><guid>https://release.digdir.no/eidas/prod-releases/eidas-freg-gateway-fe73934ff2e9a01bf694a12caafd08f0af58ffed/</guid><description>&lt;ul&gt;
 &lt;li&gt;MIN-4387: Add minid-wallet-backend as a tenant in minid-prod (#664)&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>eformidling</title><link>https://release.digdir.no/eformidling/prod-releases/efm-virksert-d6b3d754da4b7958472ab5c7446cdcb79ceec031/</link><pubDate>Thu, 17 Dec 2026 11:36:02 +0000</pubDate><guid>https://release.digdir.no/eformidling/prod-releases/efm-virksert-d6b3d754da4b7958472ab5c7446cdcb79ceec031/</guid><description>&lt;ul&gt;

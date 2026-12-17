@@ -3,6 +3,10 @@
 &lt;li&gt;MIN-4335: Admin support via the shared admin-client config (#388)&lt;/li&gt;
 &lt;li&gt;MIN-4388: Assume user authentication for BrowserStack-signed Android builds in test (#387)&lt;/li&gt;
 &lt;li&gt;Library upgrades&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>minid</title><link>https://release.digdir.no/minid/prod-releases/minid-wallet-backend-01193e2bfd3b49c939c71c5ae17182ea7166b73d/</link><pubDate>Thu, 17 Dec 2026 12:15:28 +0000</pubDate><guid>https://release.digdir.no/minid/prod-releases/minid-wallet-backend-01193e2bfd3b49c939c71c5ae17182ea7166b73d/</guid><description>&lt;ul&gt;
+&lt;li&gt;MIN-4125: Count wrong one-time codes in onboarding towards quarantine (#417)&lt;/li&gt;
+&lt;li&gt;MIN-4336: Admin support via the shared admin-client config (#416)&lt;/li&gt;
+&lt;li&gt;Library upgrades&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>minid</title><link>https://release.digdir.no/minid/prod-releases/minid-verifier-52d8767eee9b235a9f2df471f56ca5194d1ec725/</link><pubDate>Thu, 17 Dec 2026 11:35:16 +0000</pubDate><guid>https://release.digdir.no/minid/prod-releases/minid-verifier-52d8767eee9b235a9f2df471f56ca5194d1ec725/</guid><description>&lt;ul&gt;
 &lt;li&gt;Merge pull request #56 from felleslosningerMIN-4367_test_status_list_signer_reissue&lt;/li&gt;
 &lt;li&gt;MIN-4367: Trust the reissued test status-list signer&lt;/li&gt;
