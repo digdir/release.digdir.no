@@ -16,6 +16,11 @@
 &lt;li&gt;Merge remote-tracking branch origindependabotmavenoperational-status-adminminor-and-patch-54f3df9476 into taskdependabot-consolidation-e6ccd1&lt;/li&gt;
 &lt;li&gt;Merge pull request #53 from felleslosningerdependabotmavenoperational-status-adminminor-and-patch-e81d28dc0f&lt;/li&gt;
 &lt;li&gt;Merge pull request #52 from felleslosningerdependabotnpm_and_yarnoperational-status-admintailwindminor-and-patch-f673dcc01f&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>minid</title><link>https://release.digdir.no/minid/prod-releases/minid-onthefly-school-8219daf01a0e04bc5d88977053cea2c9da2a7a0e/</link><pubDate>Wed, 23 Dec 2026 08:01:33 +0000</pubDate><guid>https://release.digdir.no/minid/prod-releases/minid-onthefly-school-8219daf01a0e04bc5d88977053cea2c9da2a7a0e/</guid><description>&lt;ul&gt;
+&lt;li&gt;MIN-4398: Upgrade minid-commons to 0.9.2 (#372)&lt;/li&gt;
+&lt;li&gt;MIN-4418: Upgrade minid-commons to 0.9.1 and org.json to 20261213 (#371)&lt;/li&gt;
+&lt;li&gt;MIN-4413: Permit minidconfig without authentication (#370)&lt;/li&gt;
+&lt;li&gt;MIN-4332: Admin support via the shared admin-client config (#368)&lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>minid</title><link>https://release.digdir.no/minid/prod-releases/minid-datawasher-4394582b3917b5f44ffc15e11671c4adbf58d4b9/</link><pubDate>Wed, 23 Dec 2026 08:01:26 +0000</pubDate><guid>https://release.digdir.no/minid/prod-releases/minid-datawasher-4394582b3917b5f44ffc15e11671c4adbf58d4b9/</guid><description>&lt;ul&gt;
 &lt;li&gt;MIN-4398: Upgrade minid-commons to 0.9.2 (#516)&lt;/li&gt;
 &lt;li&gt;MIN-4418: Upgrade minid-commons to 0.9.1, Spring Boot 4.2.0 and Spring Cloud 2026.0.0 (#515)&lt;/li&gt;
